@@ -2,7 +2,7 @@ Welcome to the Scrappy wiki!
 
 
 # Overview
-Scrappy is an auto sender tool for [LINE: ディズニー ツムツム](http://www.disney.co.jp/games/dtt.html), Disney Tsum Tsum Japan version only, scripted using [AutoHotKey](https://www.autohotkey.com/). The script was originally written by OhBoy and it is a modified version of OhBoy script.
+Scrappy [version 1.0](https://github.com/chouwong/Scrappy/releases/tag/v1.0) is an auto sender tool for [LINE: ディズニー ツムツム](http://www.disney.co.jp/games/dtt.html), Disney Tsum Tsum Japan version only, scripted using [AutoHotKey](https://www.autohotkey.com/). The script was originally written by OhBoy and it is a modified version of OhBoy script.
 
 Scrappy will start to send hearts down the leader board until end of list reached. It will then scroll up till top of the list and continue send hearts downward. It will stop sending and start to collect coins if end of list reach or after 100 times of page down of the leader board. The cycle then continue to repeat itself.   
 
