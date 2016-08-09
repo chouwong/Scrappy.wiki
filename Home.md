@@ -19,3 +19,8 @@ All the images are in the image folder inside the Scrappy script. Have a look at
 # Tuning the Sensitivity
 First you need to download [AutoHotKey](www.autohotkey.com). Once you got AutoHotkey installed, use any text editor e.g. notepad, to change the value. Save the script and then right click on the .ahk file, the one you are editing, choose "Run Script". Do not run the .exe as the .exe does not have the current changes. Test and repeat the process until you are satisfy with the changes. Then right click on the .ahk and choose "Compile Script", it will generate a new .exe and now you can start to use the .exe
 
+# Troubleshooting
+1. Scrappy does not send heart till end of list reached. To make sure it is imageendoflist.bmp causing the problem, you can do the following simple test
+ 1. Rename imagendoflist.bmp to imageendoflist.bak.bmp.
+ 1. Copy imageranking.bmp to imageendoflist.bmp.
+ 1. Run Scrappy and see if it reach end of list.
