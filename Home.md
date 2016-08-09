@@ -19,6 +19,11 @@ All the images are in the image folder inside the Scrappy script. Have a look at
 # Tuning the Sensitivity
 First you need to download [AutoHotKey](www.autohotkey.com). Once you got AutoHotkey installed, use any text editor e.g. notepad, to change the value. Save the script and then right click on the .ahk file, the one you are editing, choose "Run Script". Do not run the .exe as the .exe does not have the current changes. Test and repeat the process until you are satisfy with the changes. Then right click on the .ahk and choose "Compile Script", it will generate a new .exe and now you can start to use the .exe
 
+# Sensitivity
+Sensitivity is a value, range from 0 to 255, aid in considering an image does match. Scrappy search on the screen for a match to the image. Taking imageendoflist as an example. Scrappy suppose to do an identical search. An exact match will make Scrappy scrollup all the way back to top of the list. But the combination of hardware and software (driver in this case) make the presentation of the same image a slightly different. Hence sensitivity comes into play. A value of 0 means exact match, the higher the value the more tolerate it is.
+
+Putting this into a real life scenario. Tom is a guy with glasses. There is a place only Tom can get into. If security guard Sec follows the rule and only allows Tom to enter, that is sensitivity 0. But what if Sec allows any guys that wear glasses to enter, that will be sensitivity of 100 maybe. If Sec allow any male to get into, that is sensitivity of 150. Any human being can get in, that may be sensitivity of 255. 
+
 # Troubleshooting
 1. Scrappy does not send heart till end of list reached. To make sure it is imageendoflist.bmp causing the problem, you can do the following simple test
  1. Rename imagendoflist.bmp to imageendoflist.bak.bmp.
